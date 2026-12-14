@@ -4,7 +4,7 @@
   "description": "An example usage of Autopush-Manager that has a listen mode and a send mode.",
   "scripts": {
     "clean": "rimraf build",
-    "build": "npm run clean && tsc -p tsconfig.json"
+    "build": "pnpm run clean && tsc -p tsconfig.json"
   },
   "keywords": [],
   "repository": {
@@ -13,18 +13,19 @@
   },
   "author": "Bitwarden Inc. <hello@bitwarden.com> (https://bitwarden.com)",
   "license": "GPL-3.0-or-later",
+  "packageManager": "pnpm@11.5.2+sha512.71c631e382066efc25625d5cf029075de07b61b37f6e27350fbd84b1bda5864c8c1967adc280776b45c30a715c0359a3be08fef42d5bb09e2b99029979692916",
   "engines": {
-    "node": "~20",
-    "npm": "~10"
+    "node": "~24",
+    "pnpm": ">=11.5.2"
   },
   "devDependencies": {
-    "@types/node": "20.17.27",
+    "@types/node": "24.19.4",
     "rimraf": "6.0.1",
     "typescript": "5.5.4",
     "typescript-eslint": "8.21.0"
   },
   "dependencies": {
-    "autopush-manager": "file:../../build",
+    "autopush-manager": "link:../../build",
     "commander": "13.1.0"
   }
 }

@@ -36,8 +36,8 @@ node listen_send.js send --help
 From the `listen_send` directory, run:
 
 ```bash
-npm ci
-npm run build
+pnpm install --frozen-lockfile
+pnpm run build
 ```
 
 ### Listening for notifications

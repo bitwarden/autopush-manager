@@ -1,0 +1,12 @@
+# Standalone example project. This file keeps pnpm from treating the
+# repository root's pnpm-workspace.yaml as this project's workspace root.
+
+# Supply-chain hardening (VULN-545): only install versions published at least 7 days ago.
+minimumReleaseAge: 10080
+
+saveExact: true
+
+# Dependency lifecycle scripts are blocked unless explicitly approved here.
+allowBuilds:
+    # The bundler used by build.mjs; its postinstall validates and optimizes the platform binary.
+    esbuild: true

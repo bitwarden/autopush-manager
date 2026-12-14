@@ -1,0 +1,14 @@
+# pnpm project settings. This repo is a single package, not a workspace; the
+# examples under examples/ are standalone projects with their own settings.
+
+# Supply-chain hardening (VULN-545): only install versions published at least 7 days ago.
+minimumReleaseAge: 10080
+
+# Moved from .npmrc; pnpm 11 only reads auth/registry settings from .npmrc.
+saveExact: true
+
+# Dependency lifecycle scripts are blocked unless explicitly approved here.
+allowBuilds:
+    # Used by eslint-import-resolver-typescript. Its postinstall only compiles a
+    # fallback when the prebuilt optional platform package is missing, which it isn't.
+    unrs-resolver: false
