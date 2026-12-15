@@ -6,7 +6,7 @@ This library follows the Mozilla Web Push Proprietary Protocol, helpfully docume
 
 ## Build
 
-This project uses Node.js 24 (see `.nvmrc`) and [pnpm](https://pnpm.io) 11. The exact pnpm version is pinned in the
+This project uses Node.js 24 (see `.nvmrc`) and [pnpm](https://pnpm.io) 12. The exact pnpm version is pinned in the
 `packageManager` field of `package.json`; run `corepack enable` once so Corepack provides it.
 
 To build the project, run:
