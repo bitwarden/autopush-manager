@@ -1,0 +1,7 @@
+# Standalone example project. This file keeps pnpm from treating the
+# repository root's pnpm-workspace.yaml as this project's workspace root.
+
+# Supply-chain hardening (VULN-545): only install versions published at least 7 days ago.
+minimumReleaseAge: 10080
+
+saveExact: true
