@@ -1,5 +1,7 @@
-# pnpm project settings. This repo is a single package, not a workspace; the
-# examples under examples/ are standalone projects with their own settings.
+# pnpm project settings. This repo is a single package, not a workspace: there is
+# no `packages` field. pnpm only reads settings such as allowBuilds from this file.
+# The examples under examples/ are standalone projects with their own lockfiles; each
+# has its own pnpm-workspace.yaml so pnpm doesn't use this file as their workspace root.
 
 # Supply-chain hardening (VULN-545): only install versions published at least 7 days ago.
 minimumReleaseAge: 10080

@@ -8,5 +8,6 @@ saveExact: true
 
 # Dependency lifecycle scripts are blocked unless explicitly approved here.
 allowBuilds:
-    # The bundler used by build.mjs; its postinstall validates and optimizes the platform binary.
-    esbuild: true
+    # The bundler used by build.mjs. Its postinstall only validates and optimizes the
+    # platform binary; esbuild runs from the prebuilt @esbuild/<platform> package without it.
+    esbuild: false
