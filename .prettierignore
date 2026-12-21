@@ -6,5 +6,8 @@
 documentation.json
 storybook-static
 
+# Lockfiles
+**/pnpm-lock.yaml
+
 # Github Workflows
 .github/workflows
